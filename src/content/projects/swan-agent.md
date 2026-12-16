@@ -6,6 +6,9 @@ summary: "Python package, CLI and AI-assistant skills that run the SWAN 41.51 sp
 updated: 2026-12-16
 order: 10
 repo: "https://github.com/EinggrauMFW/swan-agent"
+doi: "10.5281/zenodo.25283361"
+ogImage: "/figures/swan-agent-overview.png"
+ogImageAlt: "swan-agent example outputs for Pelabuhan Ratu, West Java: storm wave map, 100-year design waves, seasonal wave power, and longshore drift"
 release:
   tag: "v0.1.0"
   date: 2026-12-15

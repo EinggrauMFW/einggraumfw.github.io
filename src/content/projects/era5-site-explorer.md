@@ -11,6 +11,8 @@ release:
   date: 2026-10-05
   url: "https://github.com/EinggrauMFW/ERA5-Site-Explorer/releases/tag/v0.1.1"
 doi: "10.5281/zenodo.23129942"
+ogImage: "/figures/era5-site-explorer-analysis.jpg"
+ogImageAlt: "ERA5 Site Explorer wave-energy resource analysis view"
 languages: ["Python", "JavaScript", "HTML", "CSS"]
 licence: "MIT"
 commit:

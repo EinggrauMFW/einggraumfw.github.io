@@ -48,6 +48,10 @@ if (data.release) {
 }
 if (data.doi) {
   jsonLd.identifier = `https://doi.org/${data.doi}`;
+  jsonLd.sameAs = [`https://doi.org/${data.doi}`];
+}
+if (data.ogImage) {
+  jsonLd.image = new URL(data.ogImage, Astro.site).href;
 }
 ---
 
@@ -56,6 +60,8 @@ if (data.doi) {
   description={metaDescription}
   path={`/projects/${id}/`}
   mdHref={mdHref}
+  ogImage={data.ogImage}
+  ogImageAlt={data.ogImageAlt}
   jsonLd={jsonLd}
 >
   <article>

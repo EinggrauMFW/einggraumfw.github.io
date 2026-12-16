@@ -20,6 +20,8 @@ const projects = defineCollection({
       })
       .optional(),
     doi: z.string().optional(),
+    ogImage: z.string().optional(),
+    ogImageAlt: z.string().optional(),
     languages: z.array(z.string()).default([]),
     licence: z.string().optional(),
     commit: z
