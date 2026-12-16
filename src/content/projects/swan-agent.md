@@ -87,6 +87,8 @@ demonstrates wave climate, 47-year ERA5 design waves and water levels, wave ener
 data with no local measurements and guessed breakwater/beach inputs, so it is a demonstration, not a design
 study.[^report]
 
+<figure><img src="/figures/swan-agent-overview.png" alt="Four-panel swan-agent example output for Pelabuhan Ratu, West Java: storm wave height map, 100-year design waves at the port, seasonal wave power, and longshore sediment drift" width="1556" height="1236" loading="lazy"><figcaption>Example outputs for Pelabuhan Ratu, West Java from the demonstration site report: storm wave map, 100-year design waves at the port, seasonal wave power, and longshore drift (open global data and guessed coastal inputs; demonstration only).</figcaption></figure>
+
 <details open>
 <summary><h2>Limitations and open items</h2></summary>
 
