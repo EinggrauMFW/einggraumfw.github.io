@@ -1,12 +1,13 @@
 ---
 title: "swan-agent"
+seoTitle: "swan-agent: run the SWAN wave model from YAML or an AI assistant"
 status: "In progress"
 statusNote: "v0.1.0 + active main; usable locally; 444 CI tests, SWAN test bench and offshore altimetry pass; no real-site buoy calibration yet, not for design"
 summary: "Python package, CLI and AI-assistant skills that run the SWAN 41.51 spectral wave model from short YAML requests, check the outputs and produce traceable site reports."
 updated: 2026-12-16
 order: 10
 repo: "https://github.com/EinggrauMFW/swan-agent"
-doi: "10.5281/zenodo.25283361"
+doi: "10.5281/zenodo.25283360"
 ogImage: "/figures/swan-agent-overview.png"
 ogImageAlt: "swan-agent example outputs for Pelabuhan Ratu, West Java: storm wave map, 100-year design waves, seasonal wave power, and longshore drift"
 release:

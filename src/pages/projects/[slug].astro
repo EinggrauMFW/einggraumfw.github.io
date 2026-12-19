@@ -56,7 +56,7 @@ if (data.ogImage) {
 ---
 
 <Base
-  title={data.title}
+  title={data.seoTitle ?? data.title}
   description={metaDescription}
   path={`/projects/${id}/`}
   mdHref={mdHref}

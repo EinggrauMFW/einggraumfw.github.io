@@ -5,6 +5,8 @@ const projects = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
   schema: z.object({
     title: z.string(),
+    // Optional <title> for search results; the page h1 stays `title`.
+    seoTitle: z.string().optional(),
     status: z.enum(["Verified", "In progress", "Planned"]),
     statusNote: z.string(),
     summary: z.string(),
