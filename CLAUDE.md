@@ -11,7 +11,7 @@ Personal engineering portfolio of Faris Winawan (GitHub `EinggrauMFW`), deployed
 | `src/content/projects/<slug>.md` | One page per project (frontmatter + body). Also served as `/projects/<slug>.md`. |
 | `src/pages/` | `index`, `about`, `contact`, `projects/[slug]`, plus endpoints `llms.txt`, `projects.json`, `sitemap.xml`, `projects/[slug].md`. |
 | `src/layouts/Base.astro`, `src/styles/site.css` | Layout, meta, JSON-LD; typewriter design tokens. |
-| `public/site.js` | Progressive enhancement only: typing effect, status filter, theme toggle. Every page must work without it. |
+| `public/site.js` | Progressive enhancement only: typing effect, status filter, theme toggle, footer view counter (Abacus, site-wide total, live host only). Every page must work without it. |
 | `scripts/drift.mjs` | Compares project frontmatter with each GitHub repo (release, README test count, last commit). |
 | `scripts/check-output.mjs` | Checks `dist/`: `projects.json` shape, `llms.txt`, `.md` mirrors, no `TODO(verify)`. |
 

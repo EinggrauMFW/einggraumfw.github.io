@@ -102,5 +102,19 @@
       if (countEl) countEl.textContent = shown + " of " + total + " shown";
     });
   }
+
+  // 4. View counter: one site-wide total, counted only on the live site.
+  // Abacus stores a number per key; no cookies, no account. The line stays hidden if the call fails.
+  var views = document.getElementById("view-count");
+  if (views && window.fetch && location.hostname === "einggraumfw.github.io") {
+    fetch("https://abacus.jasoncameron.dev/hit/einggraumfw.github.io/site-views")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || typeof d.value !== "number") return;
+        views.querySelector("span").textContent = d.value.toLocaleString("en-US");
+        views.hidden = false;
+      })
+      .catch(function () {});
+  }
 })();
 
