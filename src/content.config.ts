@@ -22,6 +22,13 @@ const projects = defineCollection({
       })
       .optional(),
     doi: z.string().optional(),
+    preprint: z
+      .object({
+        doi: z.string(),
+        server: z.string(),
+        date: z.coerce.date(),
+      })
+      .optional(),
     ogImage: z.string().optional(),
     ogImageAlt: z.string().optional(),
     languages: z.array(z.string()).default([]),

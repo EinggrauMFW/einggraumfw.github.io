@@ -50,6 +50,15 @@ if (data.doi) {
   jsonLd.identifier = `https://doi.org/${data.doi}`;
   jsonLd.sameAs = [`https://doi.org/${data.doi}`];
 }
+if (data.preprint) {
+  jsonLd.subjectOf = {
+    "@type": "ScholarlyArticle",
+    url: `https://doi.org/${data.preprint.doi}`,
+    identifier: `https://doi.org/${data.preprint.doi}`,
+    datePublished: data.preprint.date.toISOString().slice(0, 10),
+    publisher: data.preprint.server,
+  };
+}
 if (data.ogImage) {
   jsonLd.image = new URL(data.ogImage, Astro.site).href;
 }
@@ -92,6 +101,13 @@ if (data.ogImage) {
         data.doi && (
           <li>
             DOI: <a href={`https://doi.org/${data.doi}`}>{data.doi}</a>
+          </li>
+        )
+      }
+      {
+        data.preprint && (
+          <li>
+            Preprint: <a href={`https://doi.org/${data.preprint.doi}`}>{data.preprint.doi}</a> ({data.preprint.server}, not peer reviewed)
           </li>
         )
       }
