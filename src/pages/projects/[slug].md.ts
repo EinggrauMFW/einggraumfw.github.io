@@ -40,6 +40,9 @@ export const GET: APIRoute = async (context) => {
   if (data.doi) {
     lines.push(`DOI: https://doi.org/${data.doi}`);
   }
+  if (data.preprint) {
+    lines.push(`Preprint: https://doi.org/${data.preprint.doi} (${data.preprint.server}, not peer reviewed)`);
+  }
   lines.push(`Canonical page: ${canonicalUrl}`);
   lines.push("");
 

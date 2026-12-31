@@ -38,6 +38,13 @@ export const GET: APIRoute = async (context) => {
           }
         : null,
       doi: data.doi ?? null,
+      preprint: data.preprint
+        ? {
+            doi: data.preprint.doi,
+            server: data.preprint.server,
+            date: data.preprint.date.toISOString().slice(0, 10),
+          }
+        : null,
       commit: commitSha,
       languages: data.languages ?? [],
       licence: data.licence ?? null,
